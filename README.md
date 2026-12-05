@@ -1,4 +1,4 @@
-Ex04 – Simple Calculator using React.js
+Ex04 – Simple Calculator using React.js.
 
 Date: 05-12-2026
 Name: Sifiz A
