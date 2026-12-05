@@ -1,49 +1,42 @@
-Ex04 Simple Calculator - React Project
-Date:05-12-2026
-Name : Sifiz A
-Reg No : 212225040414
+Ex04 – Simple Calculator using React.js
+
+Date: 05-12-2026
+Name: Sifiz A
+Reg No: 212225040414
+
 AIM
-To develop a Simple Calculator using React.js with clean and responsive design, ensuring a smooth user experience across different screen sizes.
+
+To develop a Simple Calculator using React.js with a clean and responsive design, ensuring a smooth user experience across different screen sizes.
 
 ALGORITHM
-STEP 1
-Create a React App.
 
-STEP 2
-Open a terminal and run:
+Step 1: Create a React application using the following commands:
 
 npx create-react-app simple-calculator
 cd simple-calculator
 npm start
-STEP 3
-Inside the src/ folder, create a new file Calculator.js and define the basic structure.
 
-STEP 4
-Plan the UI: Display screen, number buttons (0-9), operators (+, -, *, /), clear (C), and equal (=).
+Step 2: Open the project in VS Code and navigate to the src folder.
 
-STEP 5
-Create a new file Calculator.css in src/ and add the styling.
+Step 3: Create a new file named Calculator.js and define the basic calculator component.
 
-STEP 6
-Open src/App.js and modify it.
+Step 4: Design the calculator interface with a display screen and buttons for numbers (0–9), arithmetic operators (+, -, *, /), clear (C), and equal (=).
 
-STEP 7
-Start the development server. npm start
+Step 5: Create a Calculator.css file and add the necessary CSS styles.
 
-STEP 8
-Open http://localhost:3000/ in the browser.
+Step 6: Open App.js, import the Calculator component, and render it.
 
-STEP 9
-Test the calculator by entering numbers and operations.
+Step 7: Start the development server using npm start.
 
-STEP 10
-Fix styling issues and refine content placement.
+Step 8: Open http://localhost:3000/ in the browser.
 
-STEP 11
-Deploy the website.
+Step 9: Test the calculator by entering numbers and performing arithmetic operations.
 
-STEP 12
-Upload to GitHub Pages for free hosting.
+Step 10: Fix styling issues and refine the content placement.
+
+Step 11: Deploy the website.
+
+Step 12: Upload the project to GitHub for version control and sharing.
 
 PROGRAM:
 
@@ -183,5 +176,9 @@ export default Calculator;
 
 ```
 OUTPUT
+![alt text](image1.png)
+![alt text](image2.jpeg)
+
 RESULT
-The program for developing a simple calculator in React.js is executed successfully.
+
+The program for developing a Simple Calculator using React.js was executed successfully.
